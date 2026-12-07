@@ -35,6 +35,7 @@
 | [1046-last-stone-weight](https://github.com/Rahul-Sau/LeetCode-DSA/tree/master/1046-last-stone-weight) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Rahul-Sau/LeetCode-DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1631-path-with-minimum-effort](https://github.com/Rahul-Sau/LeetCode-DSA/tree/master/1631-path-with-minimum-effort) |
+| [1822-sign-of-the-product-of-an-array](https://github.com/Rahul-Sau/LeetCode-DSA/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Rahul-Sau/LeetCode-DSA/tree/master/2215-find-the-difference-of-two-arrays) |
 ## Divide and Conquer
 |  |
@@ -182,6 +183,7 @@
 | [0509-fibonacci-number](https://github.com/Rahul-Sau/LeetCode-DSA/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/Rahul-Sau/LeetCode-DSA/tree/master/0877-stone-game) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Rahul-Sau/LeetCode-DSA/tree/master/1071-greatest-common-divisor-of-strings) |
+| [1822-sign-of-the-product-of-an-array](https://github.com/Rahul-Sau/LeetCode-DSA/tree/master/1822-sign-of-the-product-of-an-array) |
 | [3871-count-commas-in-range-ii](https://github.com/Rahul-Sau/LeetCode-DSA/tree/master/3871-count-commas-in-range-ii) |
 ## Dynamic Programming
 |  |
