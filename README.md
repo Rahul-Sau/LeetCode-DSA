@@ -124,6 +124,7 @@
 | [0392-is-subsequence](https://github.com/Rahul-Sau/LeetCode-DSA/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/Rahul-Sau/LeetCode-DSA/tree/master/0443-string-compression) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Rahul-Sau/LeetCode-DSA/tree/master/0557-reverse-words-in-a-string-iii) |
+| [0657-robot-return-to-origin](https://github.com/Rahul-Sau/LeetCode-DSA/tree/master/0657-robot-return-to-origin) |
 | [0709-to-lower-case](https://github.com/Rahul-Sau/LeetCode-DSA/tree/master/0709-to-lower-case) |
 | [0767-reorganize-string](https://github.com/Rahul-Sau/LeetCode-DSA/tree/master/0767-reorganize-string) |
 | [0981-time-based-key-value-store](https://github.com/Rahul-Sau/LeetCode-DSA/tree/master/0981-time-based-key-value-store) |
@@ -445,4 +446,8 @@
 |  |
 | ------- |
 | [0933-number-of-recent-calls](https://github.com/Rahul-Sau/LeetCode-DSA/tree/master/0933-number-of-recent-calls) |
+## Simulation
+|  |
+| ------- |
+| [0657-robot-return-to-origin](https://github.com/Rahul-Sau/LeetCode-DSA/tree/master/0657-robot-return-to-origin) |
 <!---LeetCode Topics End-->
