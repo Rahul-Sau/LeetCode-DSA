@@ -186,6 +186,7 @@
 | [0509-fibonacci-number](https://github.com/Rahul-Sau/LeetCode-DSA/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/Rahul-Sau/LeetCode-DSA/tree/master/0877-stone-game) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Rahul-Sau/LeetCode-DSA/tree/master/1071-greatest-common-divisor-of-strings) |
+| [1523-count-odd-numbers-in-an-interval-range](https://github.com/Rahul-Sau/LeetCode-DSA/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Rahul-Sau/LeetCode-DSA/tree/master/1822-sign-of-the-product-of-an-array) |
 | [3871-count-commas-in-range-ii](https://github.com/Rahul-Sau/LeetCode-DSA/tree/master/3871-count-commas-in-range-ii) |
 ## Dynamic Programming
